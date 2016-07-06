@@ -2,7 +2,10 @@ Welcome to the pico wiki!
 
 ## Videos
 
- * [remote timing attacks](https://www.youtube.com/watch?v=M_AHQ47BRkY)
+ * [time trial](https://www.youtube.com/watch?v=md6NEmq1n-A)
+ * Sebastian Schinzel
+   * [Side Channel Attacks im Web - Software Security für SAP Systeme](https://www.youtube.com/watch?v=qM_WtSNQE30)
+   * [remote timing attacks](https://www.youtube.com/watch?v=M_AHQ47BRkY)
  * [nanown](https://www.youtube.com/watch?v=KirTCSAvt9M)
    * Kalman filter to reduce noise
    * quadsummary
