@@ -85,3 +85,76 @@ for i in range(times):
 # Close output file       
 f.close()
 ```
+
+## Captured Samples
+
+The target for this run was a Docker build of https://github.com/andresriancho/django-rest-framework-timing at commit `474c414ee7187e2e0c07c153719494b9baf91be0`.
+
+```csv
+```
+
+## Histogram
+
+```python
+import sys
+import requests
+requests.packages.urllib3.disable_warnings()
+
+import plotly
+
+from plotly.graph_objs import Histogram, Layout, Figure
+
+
+def read_timing_samples(itoken):
+	samples = []
+
+	for line in file('output.csv'):
+		line = line.strip()
+		try:
+			num, token, cpu_ticks = line.split(';')
+		except:
+			print('Ignoring line: %s' % line)
+		
+		if token == itoken:
+			samples.append(int(cpu_ticks))
+
+	return samples
+
+
+# Should be different (success and fail)
+x0 = read_timing_samples('224a93060c0dd4fb931d05083b4cb7b6a8000000')
+x1 = read_timing_samples('224a93060c0dd4fb931d05083b4cb7b6a0000000')
+
+assert x0
+assert x1
+
+sample_ok = Histogram(
+    x=x0,
+    name='Success (takes longer)',
+    histnorm='count',
+    opacity=0.4
+)
+
+sample_fail = Histogram(
+    x=x1,
+    name='Fail #1',
+    histnorm='count',
+    opacity=0.4
+)
+
+data = [sample_ok, sample_fail]
+layout = Layout(
+    barmode='overlay',
+    xaxis=dict(
+        title='Response time (ms)'
+    ),
+    yaxis=dict(
+        title='Count'
+    ),
+    bargap=0.0,
+    bargroupgap=0.0
+)
+
+fig = Figure(data=data, layout=layout)
+plotly.offline.plot(fig)
+```
