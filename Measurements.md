@@ -1,3 +1,10 @@
+## Precision
+
+There are multiple ways to measure time in timing attacks:
+ * Naive: `time.time()` before and after sending HTTP request
+ * [fau_timer.c](https://github.com/seecurity/mona-timing-lib/blob/master/fau_timer.c) style: Measuring the CPU ticks between the last TCP packet in the HTTP request and the HTTP response.
+ * [nanown](https://github.com/ecbftw/nanown) style: Analyze TCP/IP timestamps
+
 ## Jitter and Noise
 
 When measuring time we want to reduce jitter / noise introduced by:
