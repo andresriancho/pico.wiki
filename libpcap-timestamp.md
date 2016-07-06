@@ -17,3 +17,21 @@ A great documentation explaining all the issues with PCAP timestamping is [here]
 ## Where are packets timestamped?
 
 If packets are timestamped at kernel level and that info is propagated to userland, then there is no difference between writing a minimalistic C sniffer with libpcap and/or using scapy.
+
+Note that [this](https://www.wireshark.org/docs/wsug_html_chunked/ChAdvTimestamps.html) is not specific enough:
+
+> So where do these time stamps come from? While capturing, Wireshark gets the time stamps from the libpcap (WinPcap) library, which in turn gets them from the operating system kernel. If the capture data is loaded from a capture file, Wireshark obviously gets the data from that file.
+
+Since it could be like this (good):
+
+```python
+packet = kernel.get_packet()
+packet.timestamp
+```
+
+Or like this (bad):
+
+```python
+packet = kernel.get_packet()
+timestamp = kernel.get_time()
+```
