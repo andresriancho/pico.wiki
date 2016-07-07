@@ -5,7 +5,7 @@ Welcome to the pico wiki!
  * [time trial](https://www.youtube.com/watch?v=md6NEmq1n-A)
  * Sebastian Schinzel
    * [Time is on my Side](https://www.youtube.com/watch?v=ykNt8pSQFZQ)
-   * [Side Channel Attacks im Web - Software Security für SAP Systeme](https://www.youtube.com/watch?v=qM_WtSNQE30)
+   * (german) [Side Channel Attacks im Web - Software Security für SAP Systeme](https://www.youtube.com/watch?v=qM_WtSNQE30)
    * [remote timing attacks](https://www.youtube.com/watch?v=M_AHQ47BRkY)
  * [nanown](https://www.youtube.com/watch?v=KirTCSAvt9M)
    * Kalman filter to reduce noise
