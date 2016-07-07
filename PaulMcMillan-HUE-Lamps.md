@@ -6,7 +6,8 @@ The code is available [here](https://github.com/PaulMcMillan/2014_ekoparty/tree/
 
 ## The good
 
- * He used a hardware network card. He used an ethernet card with IEEE 1588; `intel i350`
+ * Used a hardware network card. He used an ethernet card with IEEE 1588; `intel i350`
+ * Used K-S test to determine if two series are equal or not
 
 ## The bad
 
