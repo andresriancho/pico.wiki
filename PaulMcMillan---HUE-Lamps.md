@@ -6,7 +6,7 @@ The code is available [here](https://github.com/PaulMcMillan/2014_ekoparty/tree/
 
 ## The good
 
- * He used a hardware network card
+ * He used a hardware network card. He used an ethernet card with IEEE 1588; `intel i350`
 
 ## The bad
 
