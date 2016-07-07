@@ -35,3 +35,5 @@ Or like this (bad):
 packet = kernel.get_packet()
 timestamp = kernel.get_time()
 ```
+
+After talking with `jason.fr` it seems that libpcap uses the kernel's SO_TIMESTAMPNS, so it's all good, I should be able to capture my packets using scapy.
