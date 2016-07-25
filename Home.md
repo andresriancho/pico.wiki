@@ -2,7 +2,7 @@ Welcome to the pico wiki!
 
 ## Videos
 
- * [Black Hat USA 2010: Exploiting Timing Attacks in Widespread Systems](https://www.youtube.com/watch?v=idjDiBtu93Y)
+ * [Black Hat USA 2010: Exploiting Timing Attacks in Widespread Systems](https://www.youtube.com/watch?v=9i9jhPo9jTM)
  * [time trial](https://www.youtube.com/watch?v=md6NEmq1n-A)
  * Sebastian Schinzel
    * [Time is on my Side](https://www.youtube.com/watch?v=ykNt8pSQFZQ)
