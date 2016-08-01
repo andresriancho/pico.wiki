@@ -4,10 +4,9 @@ This page holds the results of the [string comparison](https://github.com/andres
 ## Environment
  * Ubuntu 14.04
  * Linux 3.13.0-91-generic #138-Ubuntu SMP Fri Jun 24 17:00:34 UTC 2016 x86_64
- * 64-bit CPU
- * Quadcore
- * AMD Phenom(tm) II X4 945 Processor
+ * Quad Core / 64-bit CPU / AMD Phenom(tm) II X4 945 Processor
  * CPU MHz: 800.000
+ * `ldd --version`: (Ubuntu EGLIBC 2.19-0ubuntu6.9) 2.19
 
 ## String compare
 
