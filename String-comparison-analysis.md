@@ -11,9 +11,11 @@ This page holds the results of the [string comparison](https://github.com/andres
 
 ## String compare
 
-## Python2.7 Summary
+## CPython2.7 Summary
+ * Used `Python 2.7.6 (default, Jun 22 2015, 17:58:13)`
+ * CPython implements strcmp using [string_richcompare](https://hg.python.org/cpython/file/2.7/Objects/stringobject.c#l1192)
 
-## Python3 Summary
+## CPython3 Summary
 
 ## Repository
 Code used to generate this data can be found at [https://github.com/andresriancho/pico-string-compare-local/tree/master](https://github.com/andresriancho/pico-string-compare-local/tree/master)
