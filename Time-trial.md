@@ -10,7 +10,7 @@
  * [100ns in a LAN environment](https://github.com/andresriancho/pico/issues/56)
  * String comparison exploitable remotely?
     * 64bit OSs compare 8 bytes at the time
-    * *NO*
+    * **NO**
 
 ## The bad
 
