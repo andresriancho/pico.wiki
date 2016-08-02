@@ -18,3 +18,16 @@ This page holds the results of the [string comparison](https://github.com/andres
 
 ## Repository
 Code used to generate this data can be found at [https://github.com/andresriancho/pico-string-compare-local/tree/master](https://github.com/andresriancho/pico-string-compare-local/tree/master)
+
+## Time Trial data
+
+All numbers are in nanoseconds
+
+| Language | Function        | Lawson (2010)           | i5-3210M - 2.50GHz | Cortex-A8 - 1GHz |
+|          |                 | per byte                | per word           | per byte         |
+|----------|-----------------|-------------------------|--------------------|------------------|
+| C        | memcmp          | 0.719                   | 0.243              | 1.37             |
+| C        | strcmp          | -                       | 0.41               | 4.04             |
+| Ruby     | str ==          | 0.840                   | 0.36               | 1.75             |
+| Python   | str ==          | 1.400                   | 0.224              | 1.48             |
+| Java     | String.equals   | 40.594                  | 7.65               | 18.91            |
