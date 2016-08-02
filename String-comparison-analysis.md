@@ -16,7 +16,7 @@ All numbers are in nanoseconds
 | C        | memcmp          |                                              |
 | C        | strcmp          |                                              |
 | Ruby     | str ==          |                                              |
-| Python   | str ==          | 0.505                                        |
+| Python   | str ==          | 0.505 [*](https://github.com/andresriancho/pico-string-compare-local/tree/master/python2.7#analysis)                                    |
 | Java     | String.equals   |                                              |
 
 ## Time Trial data
