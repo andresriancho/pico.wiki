@@ -17,7 +17,7 @@ All numbers are in nanoseconds
 | C        | memcmp          |                         |                    |
 | C        | strcmp          |                         |                    |
 | Ruby     | str ==          |                         |                    |
-| Python   | str ==          |                         |                    |
+| Python   | str ==          | 0.505                   |                    |
 | Java     | String.equals   |                         |                    |
 
 ## Time Trial data
