@@ -24,8 +24,8 @@ Code used to generate this data can be found at [https://github.com/andresrianch
 All numbers are in nanoseconds
 
 | Language | Function        | Lawson (2010)           | i5-3210M - 2.50GHz | Cortex-A8 - 1GHz |
-|          |                 | per byte                | per word           | per byte         |
 |----------|-----------------|-------------------------|--------------------|------------------|
+|          |                 | _per byte_              | _per word_         | _per byte_       |
 | C        | memcmp          | 0.719                   | 0.243              | 1.37             |
 | C        | strcmp          | -                       | 0.41               | 4.04             |
 | Ruby     | str ==          | 0.840                   | 0.36               | 1.75             |
