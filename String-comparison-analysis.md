@@ -1,12 +1,6 @@
 ## Introduction
 This page holds the results of the [string comparison](https://github.com/andresriancho/pico/issues/47) tests which were run to understand the potential limitations of byte-per-byte timing side channels.
 
-## Analysis
- * [CPython 2.7](https://github.com/andresriancho/pico-string-compare-local/tree/master/python2.7)
-
-## Repository
-Code used to generate this data can be found at [https://github.com/andresriancho/pico-string-compare-local/tree/master](https://github.com/andresriancho/pico-string-compare-local/tree/master)
-
 ## Pico data
 
 All numbers are in nanoseconds
@@ -31,3 +25,9 @@ All numbers are in nanoseconds
 | Ruby     | str ==          | 0.840                   | 0.36               | 1.75             |
 | Python   | str ==          | 1.400                   | 0.224              | 1.48             |
 | Java     | String.equals   | 40.594                  | 7.65               | 18.91            |
+
+## Analysis
+ * [CPython 2.7](https://github.com/andresriancho/pico-string-compare-local/tree/master/python2.7)
+
+## Repository
+Code used to generate this data can be found at [https://github.com/andresriancho/pico-string-compare-local/tree/master](https://github.com/andresriancho/pico-string-compare-local/tree/master)
