@@ -13,12 +13,11 @@ All numbers are in nanoseconds
 
 | Language | Function        | AMD Phenom(tm) II X4 945 Processor - 3.00GHz |
 |----------|-----------------|----------------------------------------------|
-|          |                 | _per byte_              | _per word_         |
-| C        | memcmp          |                         |                    |
-| C        | strcmp          |                         |                    |
-| Ruby     | str ==          |                         |                    |
-| Python   | str ==          | 0.505                   | n/a                |
-| Java     | String.equals   |                         |                    |
+| C        | memcmp          |                                              |
+| C        | strcmp          |                                              |
+| Ruby     | str ==          |                                              |
+| Python   | str ==          | 0.505                                        |
+| Java     | String.equals   |                                              |
 
 ## Time Trial data
 
