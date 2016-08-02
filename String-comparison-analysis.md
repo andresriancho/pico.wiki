@@ -44,4 +44,4 @@ All numbers are in nanoseconds
  * [CPython 2.7](https://github.com/andresriancho/pico-string-compare-local/tree/master/python2.7)
 
 ## Repository
-Code used to generate this data can be found at [https://github.com/andresriancho/pico-string-compare-local/tree/master](https://github.com/andresriancho/pico-string-compare-local/tree/master)
+Code used to generate this data can be found at [pico-string-compare-local](https://github.com/andresriancho/pico-string-compare-local/tree/master)
