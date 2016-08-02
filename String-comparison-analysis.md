@@ -10,7 +10,8 @@ All numbers are in nanoseconds
 | C        | memcmp          |                                              |
 | C        | strcmp          |                                              |
 | Ruby     | str ==          |                                              |
-| Python   | str ==          | 0.505 [*](https://github.com/andresriancho/pico-string-compare-local/tree/master/python2.7#analysis)                                    |
+| Python 2.7.6   | str ==          | 0.505 [*](https://github.com/andresriancho/pico-string-compare-local/tree/master/python2.7#analysis)                                    |
+| Python 3.4.3   | str ==          |                                     |
 | Java     | String.equals   |                                              |
 
 ## Lawson data
