@@ -1,0 +1,1 @@
+[Optimized memcmp leaks useful timing differences](https://rdist.root.org/2010/08/05/optimized-memcmp-leaks-useful-timing-differences/)
