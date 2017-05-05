@@ -15,3 +15,7 @@ The problems with these idea are:
 While at OWASP LATAM Tour Montevideo [Hector](https://twitter.com/cphoton) mentioned a really cool trick I could use to increase the time required for a string comparison to be processed:
 
 https://websec.github.io/unicode-security-guide/character-transformations/#canonicalization
+
+## Attack SQL Queries
+
+A good idea by Timothy D. Morgan is to attack `SELECT * FROM credentials WHERE api_key = ?` where `?` is controlled by the attacker. Maybe those queries are slower than a simple memcmp!
