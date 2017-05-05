@@ -19,3 +19,13 @@ https://websec.github.io/unicode-security-guide/character-transformations/#canon
 ## Attack SQL Queries
 
 A good idea by Timothy D. Morgan is to attack `SELECT * FROM credentials WHERE api_key = ?` where `?` is controlled by the attacker. Maybe those queries are slower than a simple memcmp!
+
+## Attack String.equalsIgnoreCase
+
+A good idea by Pablo Alzuri is that in some cases the application might be using `equalsIgnoreCase` for some critical comparison. There are two important take aways from his idea and the measurements he performed:
+
+ * There is no optimization (like the one we see in String.equals) for equalsIgnoreCase, so the time to compare two strings increases with the number of bytes in common they have.
+
+ * We don't know how many devs will use `equalsIgnoreCase` for a critical comparison
+
+Still this could be used as a very near to real PoC
